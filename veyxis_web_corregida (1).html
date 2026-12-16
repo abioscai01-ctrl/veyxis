@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VEYXiS | Soporte gaming</title>
+<meta name="description" content="VEYXiS: soporte gaming para auriculares y mandos, con iluminación RGB y diseño tecnológico.">
+<style>
+:root{--bg:#070910;--panel:#101522;--cyan:#00d9ff;--blue:#287bff;--pink:#ff36c7;--text:#f4f7ff;--muted:#a8b2c8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 75% 8%,#111b36 0,transparent 32%),var(--bg);color:var(--text);font-family:Inter,Segoe UI,Arial,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#070910df;backdrop-filter:blur(14px);border-bottom:1px solid #222b3c}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand img{width:128px;height:60px;object-fit:contain}.links{display:flex;gap:28px;color:#c5cde0;font-size:14px}.links a:hover{color:var(--cyan)}
+.hero{display:grid;grid-template-columns:1fr 1.05fr;gap:36px;align-items:center;padding:76px 0 64px;min-height:570px}
+.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:3px;text-transform:uppercase;font-weight:800}
+h1{font-size:clamp(42px,6vw,72px);line-height:.98;margin:18px 0 20px;letter-spacing:-2px}h1 span{background:linear-gradient(90deg,var(--cyan),#8d8cff,var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:17px;line-height:1.7;color:var(--muted);max-width:510px}.actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.btn{padding:13px 20px;border-radius:10px;font-weight:800;font-size:14px;border:1px solid #33415b;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.btn.primary{background:linear-gradient(100deg,#087eaa,#315be9);border:0;box-shadow:0 8px 30px #087eaa44}.btn:hover{transform:translateY(-2px)}
+.model-card{background:linear-gradient(145deg,#141c2d,#080b13);border:1px solid #293650;border-radius:22px;padding:14px;box-shadow:0 25px 80px #0008;position:relative;overflow:hidden}
+.model-card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,#087eaa25,transparent 58%);pointer-events:none}
+#viewer{height:420px;position:relative;z-index:1;cursor:grab}#viewer:active{cursor:grabbing}
+.viewer-note{position:absolute;bottom:15px;left:18px;color:#9daac2;font-size:11px;z-index:2;letter-spacing:.5px}
+.model-tag{position:absolute;right:17px;top:16px;z-index:2;font-size:10px;letter-spacing:1.5px;color:#c3d6ff;border:1px solid #415272;padding:7px 10px;border-radius:30px;background:#0a1020b8}
+section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}.section-head h2{font-size:clamp(30px,4vw,44px);margin:10px 0}.section-head p{color:var(--muted);line-height:1.7}
+.spec-layout{display:grid;grid-template-columns:1fr 1fr;gap:20px}.spec-card,.review,.contact-card{background:linear-gradient(145deg,#121a2a,#0c111c);border:1px solid #26334b;border-radius:16px;padding:24px}
+.spec-card h3{margin:0 0 16px}.spec-list{display:grid;grid-template-columns:1fr 1fr;gap:12px}.spec{padding:14px;background:#080e19;border:1px solid #202c41;border-radius:11px}.spec b{display:block;font-size:14px;margin-bottom:5px}.spec small{color:var(--muted);line-height:1.5}
+.feature{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-bottom:1px solid #202a3c;color:#c4cde0;line-height:1.5}.feature:last-child{border:0}.dot{width:8px;height:8px;flex:0 0 8px;border-radius:50%;background:var(--cyan);margin-top:7px;box-shadow:0 0 12px var(--cyan)}
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.stars{color:#ffd66b;letter-spacing:3px}.review p{color:#c0c9dc;line-height:1.7;font-size:14px}.review strong{font-size:14px}.demo{font-size:11px;color:#ffcf77;text-align:center;margin-top:20px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.contact-card{display:flex;align-items:center;gap:16px}.contact-icon{width:48px;height:48px;border-radius:13px;background:#0b2940;color:var(--cyan);display:grid;place-items:center;font-size:23px}.contact-card small{display:block;color:var(--muted);margin-bottom:5px}.contact-card a{font-weight:700;overflow-wrap:anywhere}.contact-card a:hover{color:var(--cyan)}
+footer{border-top:1px solid #202a3c;padding:25px 0;color:#7f8ba4;font-size:12px}.foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:800px){.hero{grid-template-columns:1fr;padding:48px 0}.spec-layout,.contact-grid{grid-template-columns:1fr}.reviews{grid-template-columns:1fr}.links{gap:13px;font-size:12px}nav{height:68px}.brand img{width:100px}#viewer{height:340px}}
+@media(max-width:480px){.links{gap:9px}.links a{font-size:11px}.brand img{width:82px}.spec-list{grid-template-columns:1fr}#viewer{height:300px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#inicio"><img alt="VEYXiS" src="data:image/webp;base64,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"></a>
+<div class="links"><a href="#producto">Producto</a><a href="#opiniones">Opiniones</a><a href="#contacto">Contacto</a></div>
+</nav></div></header>
+<main>
+<div class="wrap hero" id="inicio">
+<div><div class="eyebrow">Diseñado para tu setup</div><h1>Tu espacio.<br><span>Tu estilo.</span></h1>
+<p class="lead">Descubre el soporte gaming VEYXiS: una solución para mantener tus auriculares y mandos organizados, con iluminación RGB y un diseño pensado para destacar en tu escritorio.</p>
+<div class="actions"><a class="btn primary" href="#producto">Descubrir el producto</a><a class="btn" href="#contacto">Contactar</a></div></div>
+<div class="model-card"><div class="model-tag">MODELO 3D INTERACTIVO</div><div id="viewer" aria-label="Modelo 3D interactivo del soporte gaming VEYXiS"></div><div class="viewer-note">ARRASTRA PARA GIRAR · RUEDA PARA ACERCAR</div></div>
+</div>
+<section id="producto"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Ingeniería y diseño</div><h2>Un soporte, todo en orden</h2><p>Un punto de apoyo para tus auriculares y mandos, con una estética gaming que encaja en tu setup.</p></div>
+<div class="spec-layout">
+<div class="spec-card"><h3>Materiales y componentes</h3>
+<div class="feature"><span class="dot"></span><span><b>Fibra de carbono</b> para la estructura.</span></div>
+<div class="feature"><span class="dot"></span><span><b>Batería recargable</b> integrada.</span></div>
+<div class="feature"><span class="dot"></span><span><b>Componentes electrónicos</b> para la carga inalámbrica.</span></div>
+<div class="feature"><span class="dot"></span><span><b>Luces LED</b> con estética RGB.</span></div>
+<div class="feature"><span class="dot"></span><span><b>Conexiones USB tipo C.</b></span></div>
+<div class="feature"><span class="dot"></span><span><b>Cableado y circuitos internos.</b></span></div>
+</div>
+<div class="spec-card"><h3>Características del diseño</h3><div class="spec-list">
+<div class="spec"><b>Aro central RGB</b><small>Iluminación envolvente para tu escritorio.</small></div>
+<div class="spec"><b>Soporte de auriculares</b><small>Zona superior diseñada para colgarlos.</small></div>
+<div class="spec"><b>Base estable</b><small>Superficie de apoyo para el conjunto.</small></div>
+<div class="spec"><b>Dos soportes laterales</b><small>Espacios para colocar mandos de consola.</small></div>
+<div class="spec"><b>Conectividad</b><small>Conexión USB tipo C.</small></div>
+<div class="spec"><b>Diseño gaming</b><small>Acabado oscuro con detalles luminosos.</small></div>
+</div></div></div>
+</div></section>
+<section id="opiniones"><div class="wrap">
+<div class="section-head"><div class="eyebrow">La experiencia VEYXiS</div><h2>Opiniones de clientes</h2><p>Este espacio está preparado para mostrar las valoraciones de quienes prueben el producto.</p></div>
+<div class="reviews">
+<article class="review"><div class="stars">★★★★★</div><p>“Me gusta cómo queda en el escritorio. Tener los auriculares y los mandos en un mismo sitio ayuda a mantener el setup ordenado.”</p><strong>Cliente de ejemplo</strong></article>
+<article class="review"><div class="stars">★★★★★</div><p>“La iluminación RGB le da un toque muy gaming y el diseño combina muy bien con el resto del equipo.”</p><strong>Cliente de ejemplo</strong></article>
+<article class="review"><div class="stars">★★★★☆</div><p>“Una idea práctica para organizar los accesorios. El diseño del aro luminoso es lo que más me llama la atención.”</p><strong>Cliente de ejemplo</strong></article>
+</div><div class="demo">Las reseñas anteriores son textos de demostración, no testimonios reales. Sustituidlos por opiniones verificadas cuando las tengáis.</div>
+</div></section>
+<section id="contacto"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Estamos aquí para ayudarte</div><h2>Contacta con VEYXiS</h2><p>¿Tienes alguna pregunta sobre nuestro soporte gaming? Escríbenos o llámanos.</p></div>
+<div class="contact-grid">
+<div class="contact-card"><div class="contact-icon">☎</div><div><small>Teléfono</small><a href="tel:+34613089200">613 089 200</a></div></div>
+<div class="contact-card"><div class="contact-icon">✉</div><div><small>Correo electrónico</small><a href="mailto:veyxis.empres@gmail.com">veyxis.empres@gmail.com</a></div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 VEYXiS. Todos los derechos reservados.</span><span>Soportes gaming para auriculares y mandos.</span></div></footer>
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js"}}
+</script>
+<script type="module">
+import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js';
+import {OrbitControls} from 'https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/controls/OrbitControls.js';
+const host=document.getElementById('viewer');
+try {
+const scene=new THREE.Scene();scene.background=new THREE.Color(0x0b1020);
+const camera=new THREE.PerspectiveCamera(42,host.clientWidth/host.clientHeight,.1,100);camera.position.set(5,3.2,7);
+const renderer=new THREE.WebGLRenderer({antialias:true,alpha:true});renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.setSize(host.clientWidth,host.clientHeight);renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;renderer.outputColorSpace=THREE.SRGBColorSpace;host.appendChild(renderer.domElement);
+const controls=new OrbitControls(camera,renderer.domElement);controls.enableDamping=true;controls.target.set(0,1.8,0);controls.minDistance=4;controls.maxDistance=11;controls.maxPolarAngle=Math.PI*.83;
+scene.add(new THREE.HemisphereLight(0xb9d8ff,0x15101f,2));
+const key=new THREE.DirectionalLight(0xffffff,3);key.position.set(4,7,5);scene.add(key);
+const cyan=new THREE.PointLight(0x00cfff,30,9);cyan.position.set(-3,2,2);scene.add(cyan);
+const pink=new THREE.PointLight(0xff29bd,24,8);pink.position.set(3,2,-2);scene.add(pink);
+const black=new THREE.MeshStandardMaterial({color:0x111722,metalness:.78,roughness:.27});
+const edge=new THREE.MeshStandardMaterial({color:0x303d50,metalness:.85,roughness:.22});
+const baseMat=new THREE.MeshStandardMaterial({color:0x090d16,metalness:.65,roughness:.3});
+const cyanMat=new THREE.MeshStandardMaterial({color:0x00dfff,emissive:0x00aaff,emissiveIntensity:2,metalness:.25,roughness:.25});
+const pinkMat=new THREE.MeshStandardMaterial({color:0xff39c9,emissive:0xc9008f,emissiveIntensity:1.6});
+const group=new THREE.Group();scene.add(group);
+function box(w,h,d,mat,x,y,z,bevel=.06){const mesh=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),mat);mesh.position.set(x,y,z);mesh.castShadow=true;mesh.receiveShadow=true;group.add(mesh);return mesh;}
+function cylinder(rt,rb,h,mat,x,y,z,segments=32){const m=new THREE.Mesh(new THREE.CylinderGeometry(rt,rb,h,segments),mat);m.position.set(x,y,z);m.castShadow=true;group.add(m);return m;}
+// base and layered top
+box(4.5,.38,2.25,baseMat,0,.22,0);box(4.25,.12,2.05,edge,0,.46,0);box(3.95,.08,1.8,black,0,.55,0);
+// central circular RGB arch in the vertical plane
+const ring=new THREE.Mesh(new THREE.TorusGeometry(1.75,.105,16,120),black);ring.position.set(0,2.55,-.35);group.add(ring);
+const glow=new THREE.Mesh(new THREE.TorusGeometry(1.75,.045,12,120),new THREE.MeshBasicMaterial({color:0x14eaff}));glow.position.copy(ring.position);group.add(glow);
+// lower arch feet
+box(.38,1.55,.42,black,-1.53,1.28,-.35);box(.38,1.55,.42,black,1.53,1.28,-.35);
+box(.5,.12,.55,edge,-1.53,.65,-.35);box(.5,.12,.55,edge,1.53,.65,-.35);
+// headphone hanger at top
+box(.95,.18,.38,edge,0,4.14,-.35,.08);box(.72,.12,.32,black,0,4.27,-.35,.06);
+// small padded hook
+box(.3,.18,.32,black,0,4.0,-.08,.06);
+// side controller docks: raised supports with simple controller-like silhouettes
+for(const s of [-1,1]){
+ const x=s*2.35;
+ box(.95,.18,.95,black,x,.62,0);
+ cylinder(.12,.16,.48,edge,x,.91,0);
+ const pad=new THREE.Group();pad.position.set(x,1.35,.05);pad.rotation.z=s*.12;group.add(pad);
+ const body=new THREE.Mesh(new THREE.BoxGeometry(.78,.95,.28),black);body.scale.set(1,.9,1);body.castShadow=true;pad.add(body);
+ const grip1=new THREE.Mesh(new THREE.CylinderGeometry(.13,.18,.48,20),edge);grip1.position.set(-.2,-.55,0);grip1.rotation.z=-.12;pad.add(grip1);
+ const grip2=grip1.clone();grip2.position.x=.2;grip2.rotation.z=.12;pad.add(grip2);
+ const button=new THREE.Mesh(new THREE.SphereGeometry(.055,16,12),cyanMat);button.position.set(.16,.18,.16);pad.add(button);
+}
+// front USB-C / control detail
+box(.58,.1,.08,edge,0,.58,1.05);box(.22,.045,.04,cyanMat,0,.59,1.11);
+for(let i=0;i<3;i++){const led=new THREE.Mesh(new THREE.SphereGeometry(.045,12,12),i===1?pinkMat:cyanMat);led.position.set(-.18+i*.18,.59,1.14);group.add(led)}
+// subtle carbon-style accent strips on base
+for(const s of [-1,1])box(1.15,.025,.035,s<0?cyanMat:pinkMat,s*.95,.615,.83);
+const floor=new THREE.Mesh(new THREE.CircleGeometry(7,64),new THREE.MeshStandardMaterial({color:0x080c16,roughness:.9}));floor.rotation.x=-Math.PI/2;floor.position.y=-.01;scene.add(floor);
+function resize(){const w=host.clientWidth,h=host.clientHeight;camera.aspect=w/h;camera.updateProjectionMatrix();renderer.setSize(w,h)}
+new ResizeObserver(resize).observe(host);
+function animate(){requestAnimationFrame(animate);glow.rotation.z+=.002;controls.update();renderer.render(scene,camera)}animate();
+} catch (error) {
+  console.error('No se pudo iniciar el modelo 3D:', error);
+  host.innerHTML = '<div style="height:100%;display:grid;place-items:center;text-align:center;padding:24px;color:#c5d4ee;font:14px/1.6 Arial,sans-serif">No se ha podido cargar el visor 3D.<br>Comprueba tu conexión a Internet y abre el archivo con Chrome o Edge.</div>';
+}
+</script>
+</body></html>
